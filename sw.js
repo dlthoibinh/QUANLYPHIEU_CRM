@@ -8,8 +8,7 @@ const STATIC_ASSETS = [
   BASE + 'icon-192-any.png',
   BASE + 'icon-512-any.png',
   BASE + 'icon-192-maskable.png',
-  BASE + 'icon-512-maskable.png',
-  BASE + 'evn_logo.png'
+  BASE + 'icon-512-maskable.png'
 ];
 
 self.addEventListener('install', (e) => {
