@@ -1,21 +1,13 @@
 {
-  "id": "./",
-  "name": "QUẢN LÝ PHIẾU CRM",
-  "short_name": "QLY PHIẾU CRM",
-  "description": "Bản đồ quản lý phiếu crm: xem vị trí nhân viên, bắt/kết ca, xem lộ trình 12h.",
-  "start_url": "./index.html?source=pwa",
-  "scope": "./",
+  "id": "/QUANLYPHIEU_CRM/?app=crm-ticket-manager",
+  "name": "CRM Ticket Manager EVN",
+  "short_name": "CRM EVN",
+  "description": "Quản lý phiếu CRM EVN.",
+  "start_url": "/QUANLYPHIEU_CRM/index.html?source=pwa&app=crm-ticket-manager",
+  "scope": "/QUANLYPHIEU_CRM/",
   "display": "standalone",
-  "display_override": [
-    "window-controls-overlay",
-    "standalone"
-  ],
   "background_color": "#ffffff",
   "theme_color": "#0ea5e9",
-  "orientation": "any",
-  "launch_handler": {
-    "client_mode": "navigate-existing"
-  },
   "icons": [
     {
       "src": "icon-192-any.png",
